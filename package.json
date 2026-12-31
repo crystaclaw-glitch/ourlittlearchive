@@ -1,5 +1,5 @@
 {
-  "name": "light-up-2027",
+  "name": "ourlittlearchive",
   "private": true,
   "type": "module",
   "scripts": { "dev": "wrangler dev", "deploy": "wrangler deploy" },
